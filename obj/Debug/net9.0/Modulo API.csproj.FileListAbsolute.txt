@@ -1,0 +1,5 @@
+C:\Users\bruno\Documents\Cursos\Modulo API\obj\Debug\net9.0\Modulo API.csproj.AssemblyReference.cache
+C:\Users\bruno\Documents\Cursos\Modulo API\obj\Debug\net9.0\Modulo API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruno\Documents\Cursos\Modulo API\obj\Debug\net9.0\Modulo API.AssemblyInfoInputs.cache
+C:\Users\bruno\Documents\Cursos\Modulo API\obj\Debug\net9.0\Modulo API.AssemblyInfo.cs
+C:\Users\bruno\Documents\Cursos\Modulo API\obj\Debug\net9.0\Modulo API.csproj.CoreCompileInputs.cache
